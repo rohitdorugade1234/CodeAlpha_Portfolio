@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav id="nav">
+            <a href="Education.html">My Education</a>
+            <a href="Experience.html">My Experience</a>
+            <a href="Projects.html">My Projects</a>
+            <a href="Contact.html" class="active">Contact Me</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact Me</h1>
+        <p style="text-align: center;">Let's Connect and Build Something Together!</p>
+        <section class="cards social-links" >
+            <p><a href="mailto:rohit.dorugade6@gmail.com" target="_blank"><i
+                        class="fa-regular fa-envelope"></i>rohit.dorugade6@gmail.com</a></p>
+            <p><a href="https://www.linkedin.com/in/rohit-dorugade/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i>rohit-dorugade</a></p>
+            <p><a href="https://www.instagram.com/rohitdorugade_22/" target="_blank"><i
+                        class="fa-brands fa-instagram"></i>rohitdorugade_22</a></p>
+            <p><a href="https://www.x.com/RohitDorugtt5/" target="_blank"><i
+                        class="fa-brands fa-x-twitter"></i>RohitDorugtt5</a></p>
+        </section>
+        <section class="cards">
+            <h2>Send Me a Message</h2>
+            <form action="submit_contact.php" method="post">
+                <label for="name">Full Name</label><br>
+                <input type="text" placeholder="Enter your name" name="name" class="form">
+                <br><br>
+                <label for="email">Email</label><br>
+                <input type="email" placeholder="Enter your email" name="email" class="form" required>
+                <br><br>
+                <label for="subject">Subject</label><br>
+                <input type="text" placeholder="Enter your subject" name="name" class="form" required>
+                <br><br>
+                <label for="message">Message</label><br>
+                <textarea placeholder="Write your message..." name="message" rows="5" class="form" required></textarea>
+                <br><br>
+                <button type="submit" class="submit-button">Send Message</button>
+                <!-- <input type="reset" value="Reset"> -->
+            </form>
+        </section>
+        <br>
+        <a href="index.html" class="home-button">&larr; Back to Home</a>
+    </main>
+    <div class="divider"></div>
+    <footer>
+        <p>&copy; Designed & Developed by Rohit Dorugade. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
